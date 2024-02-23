@@ -240,7 +240,9 @@ PRODUCT_COPY_FILES += \
     vendor/huawei/hi3660-common/proprietary/vendor/lib/libgpucommon_vendor_client.so:$(TARGET_COPY_OUT_VENDOR)/lib/libgpucommon_vendor_client.so \
     vendor/huawei/hi3660-common/proprietary/vendor/lib/libgralloc_ext.so:$(TARGET_COPY_OUT_VENDOR)/lib/libgralloc_ext.so \
     vendor/huawei/hi3660-common/proprietary/vendor/lib/libhiion.so:$(TARGET_COPY_OUT_VENDOR)/lib/libhiion.so \
+    vendor/huawei/hi3660-common/proprietary/vendor/lib/libhisi_wrapper.so:$(TARGET_COPY_OUT_VENDOR)/lib/libhisi_wrapper.so \
     vendor/huawei/hi3660-common/proprietary/vendor/lib/libhuaweiaudioeffectutil.so:$(TARGET_COPY_OUT_VENDOR)/lib/libhuaweiaudioeffectutil.so \
+    vendor/huawei/hi3660-common/proprietary/vendor/lib/libhuaweicust.so:$(TARGET_COPY_OUT_VENDOR)/lib/libhuaweicust.so \
     vendor/huawei/hi3660-common/proprietary/vendor/lib/libhw_display_effect.so:$(TARGET_COPY_OUT_VENDOR)/lib/libhw_display_effect.so \
     vendor/huawei/hi3660-common/proprietary/vendor/lib/libhw_display_test.so:$(TARGET_COPY_OUT_VENDOR)/lib/libhw_display_test.so \
     vendor/huawei/hi3660-common/proprietary/vendor/lib/libiawareperf_client.so:$(TARGET_COPY_OUT_VENDOR)/lib/libiawareperf_client.so \
@@ -273,6 +275,7 @@ PRODUCT_COPY_FILES += \
     vendor/huawei/hi3660-common/proprietary/vendor/lib/vendor.huawei.hardware.hwdisplay.displayengine@1.2.so:$(TARGET_COPY_OUT_VENDOR)/lib/vendor.huawei.hardware.hwdisplay.displayengine@1.2.so \
     vendor/huawei/hi3660-common/proprietary/vendor/lib/vendor.huawei.hardware.hwdisplay.displayfactory@1.0.so:$(TARGET_COPY_OUT_VENDOR)/lib/vendor.huawei.hardware.hwdisplay.displayfactory@1.0.so \
     vendor/huawei/hi3660-common/proprietary/vendor/lib/vendor.huawei.hardware.hwdisplay@1.0.so:$(TARGET_COPY_OUT_VENDOR)/lib/vendor.huawei.hardware.hwdisplay@1.0.so \
+    vendor/huawei/hi3660-common/proprietary/vendor/lib/vendor.huawei.hardware.hwvibrator@1.0.so:$(TARGET_COPY_OUT_VENDOR)/lib/vendor.huawei.hardware.hwvibrator@1.0.so \
     vendor/huawei/hi3660-common/proprietary/vendor/lib/vendor.huawei.hardware.iawareperf@1.0.so:$(TARGET_COPY_OUT_VENDOR)/lib/vendor.huawei.hardware.iawareperf@1.0.so \
     vendor/huawei/hi3660-common/proprietary/vendor/lib/vendor.huawei.hardware.iawareperfpolicy@1.0.so:$(TARGET_COPY_OUT_VENDOR)/lib/vendor.huawei.hardware.iawareperfpolicy@1.0.so \
     vendor/huawei/hi3660-common/proprietary/vendor/lib/vendor.huawei.hardware.libteec@2.0.so:$(TARGET_COPY_OUT_VENDOR)/lib/vendor.huawei.hardware.libteec@2.0.so \
@@ -311,7 +314,9 @@ PRODUCT_COPY_FILES += \
     vendor/huawei/hi3660-common/proprietary/vendor/lib64/libgpucommon_vendor_client.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libgpucommon_vendor_client.so \
     vendor/huawei/hi3660-common/proprietary/vendor/lib64/libgralloc_ext.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libgralloc_ext.so \
     vendor/huawei/hi3660-common/proprietary/vendor/lib64/libhiion.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libhiion.so \
+    vendor/huawei/hi3660-common/proprietary/vendor/lib64/libhisi_wrapper.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libhisi_wrapper.so \
     vendor/huawei/hi3660-common/proprietary/vendor/lib64/libhuaweiaudioeffectutil.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libhuaweiaudioeffectutil.so \
+    vendor/huawei/hi3660-common/proprietary/vendor/lib64/libhuaweicust.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libhuaweicust.so \
     vendor/huawei/hi3660-common/proprietary/vendor/lib64/libhw_display_effect.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libhw_display_effect.so \
     vendor/huawei/hi3660-common/proprietary/vendor/lib64/libhw_display_test.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libhw_display_test.so \
     vendor/huawei/hi3660-common/proprietary/vendor/lib64/libiawareperf_client.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libiawareperf_client.so \
@@ -348,6 +353,7 @@ PRODUCT_COPY_FILES += \
     vendor/huawei/hi3660-common/proprietary/vendor/lib64/vendor.huawei.hardware.hwdisplay.displayengine@1.2.so:$(TARGET_COPY_OUT_VENDOR)/lib64/vendor.huawei.hardware.hwdisplay.displayengine@1.2.so \
     vendor/huawei/hi3660-common/proprietary/vendor/lib64/vendor.huawei.hardware.hwdisplay.displayfactory@1.0.so:$(TARGET_COPY_OUT_VENDOR)/lib64/vendor.huawei.hardware.hwdisplay.displayfactory@1.0.so \
     vendor/huawei/hi3660-common/proprietary/vendor/lib64/vendor.huawei.hardware.hwdisplay@1.0.so:$(TARGET_COPY_OUT_VENDOR)/lib64/vendor.huawei.hardware.hwdisplay@1.0.so \
+    vendor/huawei/hi3660-common/proprietary/vendor/lib64/vendor.huawei.hardware.hwvibrator@1.0.so:$(TARGET_COPY_OUT_VENDOR)/lib64/vendor.huawei.hardware.hwvibrator@1.0.so \
     vendor/huawei/hi3660-common/proprietary/vendor/lib64/vendor.huawei.hardware.iawareperf@1.0.so:$(TARGET_COPY_OUT_VENDOR)/lib64/vendor.huawei.hardware.iawareperf@1.0.so \
     vendor/huawei/hi3660-common/proprietary/vendor/lib64/vendor.huawei.hardware.iawareperfpolicy@1.0.so:$(TARGET_COPY_OUT_VENDOR)/lib64/vendor.huawei.hardware.iawareperfpolicy@1.0.so \
     vendor/huawei/hi3660-common/proprietary/vendor/lib64/vendor.huawei.hardware.libteec@2.0.so:$(TARGET_COPY_OUT_VENDOR)/lib64/vendor.huawei.hardware.libteec@2.0.so \
