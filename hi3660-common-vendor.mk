@@ -475,7 +475,7 @@ PRODUCT_COPY_FILES += \
     vendor/huawei/hi3660-common/proprietary/vendor/lib64/libbalong-ril-2.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libbalong-ril-2.so \
     vendor/huawei/hi3660-common/proprietary/vendor/lib64/libbalong-ril.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libbalong-ril.so \
     vendor/huawei/hi3660-common/proprietary/vendor/lib64/libbt-vendor-hisi.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libbt-vendor-hisi.so \
-    vendor/huawei/hi3660-common/proprietary/vendor/lib64/libbt-vendor-bcm.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libbt-vendor-bcm.so \
+    vendor/huawei/hi3660-common/proprietary/vendor/lib64/libbt-vendor.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libbt-vendor.so \
     vendor/huawei/hi3660-common/proprietary/vendor/lib64/libc_sec_hisi_connectivity.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libc_sec_hisi_connectivity.so \
     vendor/huawei/hi3660-common/proprietary/vendor/lib64/libc_secshared.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libc_secshared.so \
     vendor/huawei/hi3660-common/proprietary/vendor/lib64/libcamera_algo.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libcamera_algo.so \
