@@ -286,6 +286,7 @@ PRODUCT_COPY_FILES += \
     vendor/huawei/hi3660-common/proprietary/vendor/lib/libOMX.hisi.video.encoder.so:$(TARGET_COPY_OUT_VENDOR)/lib/libOMX.hisi.video.encoder.so \
     vendor/huawei/hi3660-common/proprietary/vendor/lib/libOMX_Core.so:$(TARGET_COPY_OUT_VENDOR)/lib/libOMX_Core.so \
     vendor/huawei/hi3660-common/proprietary/vendor/lib/libOmronFR.so:$(TARGET_COPY_OUT_VENDOR)/lib/libOmronFR.so \
+    vendor/huawei/hi3660-common/proprietary/vendor/lib/libOpenCL.so:$(TARGET_COPY_OUT_VENDOR)/lib/libOpenCL.so \
     vendor/huawei/hi3660-common/proprietary/vendor/lib/libOpenCLFoundation.so:$(TARGET_COPY_OUT_VENDOR)/lib/libOpenCLFoundation.so \
     vendor/huawei/hi3660-common/proprietary/vendor/lib/libRefocusContrastPosition.so:$(TARGET_COPY_OUT_VENDOR)/lib/libRefocusContrastPosition.so \
     vendor/huawei/hi3660-common/proprietary/vendor/lib/libSR_opencl.so:$(TARGET_COPY_OUT_VENDOR)/lib/libSR_opencl.so \
@@ -455,6 +456,7 @@ PRODUCT_COPY_FILES += \
     vendor/huawei/hi3660-common/proprietary/vendor/lib64/libOMX.hisi.video.encoder.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libOMX.hisi.video.encoder.so \
     vendor/huawei/hi3660-common/proprietary/vendor/lib64/libOMX_Core.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libOMX_Core.so \
     vendor/huawei/hi3660-common/proprietary/vendor/lib64/libOmronFR.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libOmronFR.so \
+    vendor/huawei/hi3660-common/proprietary/vendor/lib64/libOpenCL.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libOpenCL.so \
     vendor/huawei/hi3660-common/proprietary/vendor/lib64/libOpenCLFoundation.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libOpenCLFoundation.so \
     vendor/huawei/hi3660-common/proprietary/vendor/lib64/libRefocusContrastPosition.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libRefocusContrastPosition.so \
     vendor/huawei/hi3660-common/proprietary/vendor/lib64/libSR_opencl.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libSR_opencl.so \
