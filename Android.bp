@@ -26,15 +26,3 @@ cc_prebuilt_library_shared {
 	prefer: true,
 	soc_specific: true,
 }
-
-android_app_import {
-	name: "gnss_supl20service_hisi",
-	owner: "huawei",
-	apk: "proprietary/system/priv-app/gnss_supl20service_hisi/gnss_supl20service_hisi.apk",
-	certificate: "platform",
-	dex_preopt: {
-		enabled: false,
-	},
-	privileged: true,
-}
-

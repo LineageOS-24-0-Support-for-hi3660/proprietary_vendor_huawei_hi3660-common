@@ -619,5 +619,4 @@ PRODUCT_COPY_FILES += \
     vendor/huawei/hi3660-common/proprietary/vendor/phone.prop:$(TARGET_COPY_OUT_VENDOR)/phone.prop
 
 PRODUCT_PACKAGES += \
-    libril-hisi \
-    gnss_supl20service_hisi
+    libril-hisi
