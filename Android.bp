@@ -26,3 +26,4 @@ cc_prebuilt_library_shared {
 	prefer: true,
 	soc_specific: true,
 }
+
