@@ -185,63 +185,15 @@ PRODUCT_COPY_FILES += \
     vendor/huawei/hi3660-common/proprietary/vendor/firmware/ivp/oz.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/ivp/oz.bin \
     vendor/huawei/hi3660-common/proprietary/vendor/firmware/ivp/video_bokeh.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/ivp/video_bokeh.bin \
     vendor/huawei/hi3660-common/proprietary/vendor/firmware/nvram43455_hw.txt:$(TARGET_COPY_OUT_VENDOR)/firmware/nvram43455_hw.txt \
-    vendor/huawei/hi3660-common/proprietary/vendor/firmware/nvram43455_hw_bkl_l04.txt:$(TARGET_COPY_OUT_VENDOR)/firmware/nvram43455_hw_bkl_l04.txt \
-    vendor/huawei/hi3660-common/proprietary/vendor/firmware/nvram43455_hw_edison.txt:$(TARGET_COPY_OUT_VENDOR)/firmware/nvram43455_hw_edison.txt \
-    vendor/huawei/hi3660-common/proprietary/vendor/firmware/nvram43455_hw_eva.txt:$(TARGET_COPY_OUT_VENDOR)/firmware/nvram43455_hw_eva.txt \
-    vendor/huawei/hi3660-common/proprietary/vendor/firmware/nvram43455_hw_eva_TUCL.txt:$(TARGET_COPY_OUT_VENDOR)/firmware/nvram43455_hw_eva_TUCL.txt \
-    vendor/huawei/hi3660-common/proprietary/vendor/firmware/nvram43455_hw_eva_TUCL_oversea.txt:$(TARGET_COPY_OUT_VENDOR)/firmware/nvram43455_hw_eva_TUCL_oversea.txt \
-    vendor/huawei/hi3660-common/proprietary/vendor/firmware/nvram43455_hw_eva_TUGL.txt:$(TARGET_COPY_OUT_VENDOR)/firmware/nvram43455_hw_eva_TUGL.txt \
-    vendor/huawei/hi3660-common/proprietary/vendor/firmware/nvram43455_hw_eva_TUGL_oversea.txt:$(TARGET_COPY_OUT_VENDOR)/firmware/nvram43455_hw_eva_TUGL_oversea.txt \
-    vendor/huawei/hi3660-common/proprietary/vendor/firmware/nvram43455_hw_eva_ULG.txt:$(TARGET_COPY_OUT_VENDOR)/firmware/nvram43455_hw_eva_ULG.txt \
-    vendor/huawei/hi3660-common/proprietary/vendor/firmware/nvram43455_hw_eva_ULG_oversea.txt:$(TARGET_COPY_OUT_VENDOR)/firmware/nvram43455_hw_eva_ULG_oversea.txt \
-    vendor/huawei/hi3660-common/proprietary/vendor/firmware/nvram43455_hw_frd_l04.txt:$(TARGET_COPY_OUT_VENDOR)/firmware/nvram43455_hw_frd_l04.txt \
-    vendor/huawei/hi3660-common/proprietary/vendor/firmware/nvram43455_hw_frd_l04_oversea.txt:$(TARGET_COPY_OUT_VENDOR)/firmware/nvram43455_hw_frd_l04_oversea.txt \
-    vendor/huawei/hi3660-common/proprietary/vendor/firmware/nvram43455_hw_frd_l09.txt:$(TARGET_COPY_OUT_VENDOR)/firmware/nvram43455_hw_frd_l09.txt \
-    vendor/huawei/hi3660-common/proprietary/vendor/firmware/nvram43455_hw_frd_l09_oversea.txt:$(TARGET_COPY_OUT_VENDOR)/firmware/nvram43455_hw_frd_l09_oversea.txt \
-    vendor/huawei/hi3660-common/proprietary/vendor/firmware/nvram43455_hw_frd_tucl.txt:$(TARGET_COPY_OUT_VENDOR)/firmware/nvram43455_hw_frd_tucl.txt \
-    vendor/huawei/hi3660-common/proprietary/vendor/firmware/nvram43455_hw_galileo.txt:$(TARGET_COPY_OUT_VENDOR)/firmware/nvram43455_hw_galileo.txt \
-    vendor/huawei/hi3660-common/proprietary/vendor/firmware/nvram43455_hw_jsn_l04.txt:$(TARGET_COPY_OUT_VENDOR)/firmware/nvram43455_hw_jsn_l04.txt \
-    vendor/huawei/hi3660-common/proprietary/vendor/firmware/nvram43455_hw_knt_tucl.txt:$(TARGET_COPY_OUT_VENDOR)/firmware/nvram43455_hw_knt_tucl.txt \
     vendor/huawei/hi3660-common/proprietary/vendor/firmware/nvram43455_hw_lon_TUGL.txt:$(TARGET_COPY_OUT_VENDOR)/firmware/nvram43455_hw_lon_TUGL.txt \
     vendor/huawei/hi3660-common/proprietary/vendor/firmware/nvram43455_hw_lon_TUGL_oversea.txt:$(TARGET_COPY_OUT_VENDOR)/firmware/nvram43455_hw_lon_TUGL_oversea.txt \
     vendor/huawei/hi3660-common/proprietary/vendor/firmware/nvram43455_hw_mha_TUGL.txt:$(TARGET_COPY_OUT_VENDOR)/firmware/nvram43455_hw_mha_TUGL.txt \
     vendor/huawei/hi3660-common/proprietary/vendor/firmware/nvram43455_hw_mha_TUGL_oversea.txt:$(TARGET_COPY_OUT_VENDOR)/firmware/nvram43455_hw_mha_TUGL_oversea.txt \
-    vendor/huawei/hi3660-common/proprietary/vendor/firmware/nvram43455_hw_natasha.txt:$(TARGET_COPY_OUT_VENDOR)/firmware/nvram43455_hw_natasha.txt \
-    vendor/huawei/hi3660-common/proprietary/vendor/firmware/nvram43455_hw_next_sar.txt:$(TARGET_COPY_OUT_VENDOR)/firmware/nvram43455_hw_next_sar.txt \
     vendor/huawei/hi3660-common/proprietary/vendor/firmware/nvram43455_hw_stf_TUGL.txt:$(TARGET_COPY_OUT_VENDOR)/firmware/nvram43455_hw_stf_TUGL.txt \
     vendor/huawei/hi3660-common/proprietary/vendor/firmware/nvram43455_hw_stf_oversea.txt:$(TARGET_COPY_OUT_VENDOR)/firmware/nvram43455_hw_stf_oversea.txt \
-    vendor/huawei/hi3660-common/proprietary/vendor/firmware/nvram43455_hw_vienna.txt:$(TARGET_COPY_OUT_VENDOR)/firmware/nvram43455_hw_vienna.txt \
-    vendor/huawei/hi3660-common/proprietary/vendor/firmware/nvram43455_hw_vienna_oversea.txt:$(TARGET_COPY_OUT_VENDOR)/firmware/nvram43455_hw_vienna_oversea.txt \
     vendor/huawei/hi3660-common/proprietary/vendor/firmware/nvram43455_hw_vn1.txt:$(TARGET_COPY_OUT_VENDOR)/firmware/nvram43455_hw_vn1.txt \
     vendor/huawei/hi3660-common/proprietary/vendor/firmware/nvram4359_hw.txt:$(TARGET_COPY_OUT_VENDOR)/firmware/nvram4359_hw.txt \
     vendor/huawei/hi3660-common/proprietary/vendor/firmware/nvram4359_hw_2ant_kepler.txt:$(TARGET_COPY_OUT_VENDOR)/firmware/nvram4359_hw_2ant_kepler.txt \
-    vendor/huawei/hi3660-common/proprietary/vendor/firmware/nvram4359_hw_alps384_v1.txt:$(TARGET_COPY_OUT_VENDOR)/firmware/nvram4359_hw_alps384_v1.txt \
-    vendor/huawei/hi3660-common/proprietary/vendor/firmware/nvram4359_hw_alps384_v1_oversea.txt:$(TARGET_COPY_OUT_VENDOR)/firmware/nvram4359_hw_alps384_v1_oversea.txt \
-    vendor/huawei/hi3660-common/proprietary/vendor/firmware/nvram4359_hw_alps_v1.txt:$(TARGET_COPY_OUT_VENDOR)/firmware/nvram4359_hw_alps_v1.txt \
-    vendor/huawei/hi3660-common/proprietary/vendor/firmware/nvram4359_hw_alps_v1_oversea.txt:$(TARGET_COPY_OUT_VENDOR)/firmware/nvram4359_hw_alps_v1_oversea.txt \
-    vendor/huawei/hi3660-common/proprietary/vendor/firmware/nvram4359_hw_blanc384_v1.txt:$(TARGET_COPY_OUT_VENDOR)/firmware/nvram4359_hw_blanc384_v1.txt \
-    vendor/huawei/hi3660-common/proprietary/vendor/firmware/nvram4359_hw_blanc384_v1_oversea.txt:$(TARGET_COPY_OUT_VENDOR)/firmware/nvram4359_hw_blanc384_v1_oversea.txt \
-    vendor/huawei/hi3660-common/proprietary/vendor/firmware/nvram4359_hw_blanc_laa.txt:$(TARGET_COPY_OUT_VENDOR)/firmware/nvram4359_hw_blanc_laa.txt \
-    vendor/huawei/hi3660-common/proprietary/vendor/firmware/nvram4359_hw_blanc_v1.txt:$(TARGET_COPY_OUT_VENDOR)/firmware/nvram4359_hw_blanc_v1.txt \
-    vendor/huawei/hi3660-common/proprietary/vendor/firmware/nvram4359_hw_blanc_v1_oversea.txt:$(TARGET_COPY_OUT_VENDOR)/firmware/nvram4359_hw_blanc_v1_oversea.txt \
-    vendor/huawei/hi3660-common/proprietary/vendor/firmware/nvram4359_hw_charlotte384_v1.txt:$(TARGET_COPY_OUT_VENDOR)/firmware/nvram4359_hw_charlotte384_v1.txt \
-    vendor/huawei/hi3660-common/proprietary/vendor/firmware/nvram4359_hw_charlotte384_v1_oversea.txt:$(TARGET_COPY_OUT_VENDOR)/firmware/nvram4359_hw_charlotte384_v1_oversea.txt \
-    vendor/huawei/hi3660-common/proprietary/vendor/firmware/nvram4359_hw_charlotte384_v1_phase.txt:$(TARGET_COPY_OUT_VENDOR)/firmware/nvram4359_hw_charlotte384_v1_phase.txt \
-    vendor/huawei/hi3660-common/proprietary/vendor/firmware/nvram4359_hw_charlotte_dcm_v1.txt:$(TARGET_COPY_OUT_VENDOR)/firmware/nvram4359_hw_charlotte_dcm_v1.txt \
-    vendor/huawei/hi3660-common/proprietary/vendor/firmware/nvram4359_hw_charlotte_dcm_v1_oversea.txt:$(TARGET_COPY_OUT_VENDOR)/firmware/nvram4359_hw_charlotte_dcm_v1_oversea.txt \
-    vendor/huawei/hi3660-common/proprietary/vendor/firmware/nvram4359_hw_charlotte_r1_v1.txt:$(TARGET_COPY_OUT_VENDOR)/firmware/nvram4359_hw_charlotte_r1_v1.txt \
-    vendor/huawei/hi3660-common/proprietary/vendor/firmware/nvram4359_hw_charlotte_r1_v1_oversea.txt:$(TARGET_COPY_OUT_VENDOR)/firmware/nvram4359_hw_charlotte_r1_v1_oversea.txt \
-    vendor/huawei/hi3660-common/proprietary/vendor/firmware/nvram4359_hw_charlotte_v1.txt:$(TARGET_COPY_OUT_VENDOR)/firmware/nvram4359_hw_charlotte_v1.txt \
-    vendor/huawei/hi3660-common/proprietary/vendor/firmware/nvram4359_hw_charlotte_v1_oversea.txt:$(TARGET_COPY_OUT_VENDOR)/firmware/nvram4359_hw_charlotte_v1_oversea.txt \
-    vendor/huawei/hi3660-common/proprietary/vendor/firmware/nvram4359_hw_emily384_v1.txt:$(TARGET_COPY_OUT_VENDOR)/firmware/nvram4359_hw_emily384_v1.txt \
-    vendor/huawei/hi3660-common/proprietary/vendor/firmware/nvram4359_hw_emily384_v1_oversea.txt:$(TARGET_COPY_OUT_VENDOR)/firmware/nvram4359_hw_emily384_v1_oversea.txt \
-    vendor/huawei/hi3660-common/proprietary/vendor/firmware/nvram4359_hw_emily_v1.txt:$(TARGET_COPY_OUT_VENDOR)/firmware/nvram4359_hw_emily_v1.txt \
-    vendor/huawei/hi3660-common/proprietary/vendor/firmware/nvram4359_hw_emily_v1_oversea.txt:$(TARGET_COPY_OUT_VENDOR)/firmware/nvram4359_hw_emily_v1_oversea.txt \
-    vendor/huawei/hi3660-common/proprietary/vendor/firmware/nvram4359_hw_ever384_v1.txt:$(TARGET_COPY_OUT_VENDOR)/firmware/nvram4359_hw_ever384_v1.txt \
-    vendor/huawei/hi3660-common/proprietary/vendor/firmware/nvram4359_hw_ever384_v1_oversea.txt:$(TARGET_COPY_OUT_VENDOR)/firmware/nvram4359_hw_ever384_v1_oversea.txt \
-    vendor/huawei/hi3660-common/proprietary/vendor/firmware/nvram4359_hw_neo384_v1.txt:$(TARGET_COPY_OUT_VENDOR)/firmware/nvram4359_hw_neo384_v1.txt \
-    vendor/huawei/hi3660-common/proprietary/vendor/firmware/nvram4359_hw_neo384_v1_oversea.txt:$(TARGET_COPY_OUT_VENDOR)/firmware/nvram4359_hw_neo384_v1_oversea.txt \
-    vendor/huawei/hi3660-common/proprietary/vendor/firmware/nvram4359_hw_ravel384_v1.txt:$(TARGET_COPY_OUT_VENDOR)/firmware/nvram4359_hw_ravel384_v1.txt \
     vendor/huawei/hi3660-common/proprietary/vendor/firmware/nvram4359_hw_vicky_v1.txt:$(TARGET_COPY_OUT_VENDOR)/firmware/nvram4359_hw_vicky_v1.txt \
     vendor/huawei/hi3660-common/proprietary/vendor/firmware/nvram4359_hw_vicky_v3.txt:$(TARGET_COPY_OUT_VENDOR)/firmware/nvram4359_hw_vicky_v3.txt \
     vendor/huawei/hi3660-common/proprietary/vendor/firmware/nvram4359_hw_vicky_v3_oversea.txt:$(TARGET_COPY_OUT_VENDOR)/firmware/nvram4359_hw_vicky_v3_oversea.txt \
@@ -302,7 +254,6 @@ PRODUCT_COPY_FILES += \
     vendor/huawei/hi3660-common/proprietary/vendor/lib/libmediacomm@2.0-client.so:$(TARGET_COPY_OUT_VENDOR)/lib/libmediacomm@2.0-client.so \
     vendor/huawei/hi3660-common/proprietary/vendor/lib/libnvme.so:$(TARGET_COPY_OUT_VENDOR)/lib/libnvme.so \
     vendor/huawei/hi3660-common/proprietary/vendor/lib/liboeminfo.so:$(TARGET_COPY_OUT_VENDOR)/lib/liboeminfo.so \
-    vendor/huawei/hi3660-common/proprietary/vendor/lib/libperfgenius_vendor_client.so:$(TARGET_COPY_OUT_VENDOR)/lib/libperfgenius_vendor_client.so \
     vendor/huawei/hi3660-common/proprietary/vendor/lib/libpf_customize_hisi.so:$(TARGET_COPY_OUT_VENDOR)/lib/libpf_customize_hisi.so \
     vendor/huawei/hi3660-common/proprietary/vendor/lib/libpf_oneimage_hisi.so:$(TARGET_COPY_OUT_VENDOR)/lib/libpf_oneimage_hisi.so \
     vendor/huawei/hi3660-common/proprietary/vendor/lib/libpf_rotate_hisi.so:$(TARGET_COPY_OUT_VENDOR)/lib/libpf_rotate_hisi.so \
@@ -333,9 +284,7 @@ PRODUCT_COPY_FILES += \
     vendor/huawei/hi3660-common/proprietary/vendor/lib/vendor.huawei.hardware.hwdisplay.displayengine@1.2.so:$(TARGET_COPY_OUT_VENDOR)/lib/vendor.huawei.hardware.hwdisplay.displayengine@1.2.so \
     vendor/huawei/hi3660-common/proprietary/vendor/lib/vendor.huawei.hardware.hwdisplay.displayfactory@1.0.so:$(TARGET_COPY_OUT_VENDOR)/lib/vendor.huawei.hardware.hwdisplay.displayfactory@1.0.so \
     vendor/huawei/hi3660-common/proprietary/vendor/lib/vendor.huawei.hardware.hwdisplay@1.0.so:$(TARGET_COPY_OUT_VENDOR)/lib/vendor.huawei.hardware.hwdisplay@1.0.so \
-    vendor/huawei/hi3660-common/proprietary/vendor/lib/vendor.huawei.hardware.iawareperf@1.0.so:$(TARGET_COPY_OUT_VENDOR)/lib/vendor.huawei.hardware.iawareperf@1.0.so \
     vendor/huawei/hi3660-common/proprietary/vendor/lib/vendor.huawei.hardware.libteec@2.0.so:$(TARGET_COPY_OUT_VENDOR)/lib/vendor.huawei.hardware.libteec@2.0.so \
-    vendor/huawei/hi3660-common/proprietary/vendor/lib/vendor.huawei.hardware.perfgenius@2.0.so:$(TARGET_COPY_OUT_VENDOR)/lib/vendor.huawei.hardware.perfgenius@2.0.so \
     vendor/huawei/hi3660-common/proprietary/vendor/lib/vendor.huawei.hardware.radio.chr@1.0.so:$(TARGET_COPY_OUT_VENDOR)/lib/vendor.huawei.hardware.radio.chr@1.0.so \
     vendor/huawei/hi3660-common/proprietary/vendor/lib/vendor.huawei.hardware.radio.deprecated@1.0.so:$(TARGET_COPY_OUT_VENDOR)/lib/vendor.huawei.hardware.radio.deprecated@1.0.so \
     vendor/huawei/hi3660-common/proprietary/vendor/lib/vendor.huawei.hardware.radio.ims@1.0.so:$(TARGET_COPY_OUT_VENDOR)/lib/vendor.huawei.hardware.radio.ims@1.0.so \
@@ -479,7 +428,6 @@ PRODUCT_COPY_FILES += \
     vendor/huawei/hi3660-common/proprietary/vendor/lib64/liboeminfo.so:$(TARGET_COPY_OUT_VENDOR)/lib64/liboeminfo.so \
     vendor/huawei/hi3660-common/proprietary/vendor/lib64/libopticalzoom_acore.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libopticalzoom_acore.so \
     vendor/huawei/hi3660-common/proprietary/vendor/lib64/liboz_colorfusion_acore.so:$(TARGET_COPY_OUT_VENDOR)/lib64/liboz_colorfusion_acore.so \
-    vendor/huawei/hi3660-common/proprietary/vendor/lib64/libperfgenius_vendor_client.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libperfgenius_vendor_client.so \
     vendor/huawei/hi3660-common/proprietary/vendor/lib64/libpf_customize_hisi.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libpf_customize_hisi.so \
     vendor/huawei/hi3660-common/proprietary/vendor/lib64/libpf_oneimage_hisi.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libpf_oneimage_hisi.so \
     vendor/huawei/hi3660-common/proprietary/vendor/lib64/libpf_rotate_hisi.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libpf_rotate_hisi.so \
@@ -495,10 +443,6 @@ PRODUCT_COPY_FILES += \
     vendor/huawei/hi3660-common/proprietary/vendor/lib64/libvio.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libvio.so \
     vendor/huawei/hi3660-common/proprietary/vendor/lib64/soundfx/libhuaweiprocessing.so:$(TARGET_COPY_OUT_VENDOR)/lib64/soundfx/libhuaweiprocessing.so \
     vendor/huawei/hi3660-common/proprietary/vendor/lib64/soundfx/liboffloadvisualizer.so:$(TARGET_COPY_OUT_VENDOR)/lib64/soundfx/liboffloadvisualizer.so \
-    vendor/huawei/hi3660-common/proprietary/vendor/lib64/vendor.huawei.hardware.ai@1.0.so:$(TARGET_COPY_OUT_VENDOR)/lib64/vendor.huawei.hardware.ai@1.0.so \
-    vendor/huawei/hi3660-common/proprietary/vendor/lib64/vendor.huawei.hardware.ai@1.1.so:$(TARGET_COPY_OUT_VENDOR)/lib64/vendor.huawei.hardware.ai@1.1.so \
-    vendor/huawei/hi3660-common/proprietary/vendor/lib64/vendor.huawei.hardware.ai@1.2.so:$(TARGET_COPY_OUT_VENDOR)/lib64/vendor.huawei.hardware.ai@1.2.so \
-    vendor/huawei/hi3660-common/proprietary/vendor/lib64/vendor.huawei.hardware.ai@2.0.so:$(TARGET_COPY_OUT_VENDOR)/lib64/vendor.huawei.hardware.ai@2.0.so \
     vendor/huawei/hi3660-common/proprietary/vendor/lib64/vendor.huawei.hardware.camera.camResource.orbService@1.0.so:$(TARGET_COPY_OUT_VENDOR)/lib64/vendor.huawei.hardware.camera.camResource.orbService@1.0.so \
     vendor/huawei/hi3660-common/proprietary/vendor/lib64/vendor.huawei.hardware.camera.camResource@1.0.so:$(TARGET_COPY_OUT_VENDOR)/lib64/vendor.huawei.hardware.camera.camResource@1.0.so \
     vendor/huawei/hi3660-common/proprietary/vendor/lib64/vendor.huawei.hardware.camera.camResource@1.1.so:$(TARGET_COPY_OUT_VENDOR)/lib64/vendor.huawei.hardware.camera.camResource@1.1.so \
@@ -531,9 +475,7 @@ PRODUCT_COPY_FILES += \
     vendor/huawei/hi3660-common/proprietary/vendor/lib64/vendor.huawei.hardware.hwdisplay@1.0.so:$(TARGET_COPY_OUT_VENDOR)/lib64/vendor.huawei.hardware.hwdisplay@1.0.so \
     vendor/huawei/hi3660-common/proprietary/vendor/lib64/vendor.huawei.hardware.hwfactoryinterface@1.0.so:$(TARGET_COPY_OUT_VENDOR)/lib64/vendor.huawei.hardware.hwfactoryinterface@1.0.so \
     vendor/huawei/hi3660-common/proprietary/vendor/lib64/vendor.huawei.hardware.hwfactoryinterface@1.1.so:$(TARGET_COPY_OUT_VENDOR)/lib64/vendor.huawei.hardware.hwfactoryinterface@1.1.so \
-    vendor/huawei/hi3660-common/proprietary/vendor/lib64/vendor.huawei.hardware.iawareperf@1.0.so:$(TARGET_COPY_OUT_VENDOR)/lib64/vendor.huawei.hardware.iawareperf@1.0.so \
     vendor/huawei/hi3660-common/proprietary/vendor/lib64/vendor.huawei.hardware.libteec@2.0.so:$(TARGET_COPY_OUT_VENDOR)/lib64/vendor.huawei.hardware.libteec@2.0.so \
-    vendor/huawei/hi3660-common/proprietary/vendor/lib64/vendor.huawei.hardware.perfgenius@2.0.so:$(TARGET_COPY_OUT_VENDOR)/lib64/vendor.huawei.hardware.perfgenius@2.0.so \
     vendor/huawei/hi3660-common/proprietary/vendor/lib64/vendor.huawei.hardware.radio.chr@1.0.so:$(TARGET_COPY_OUT_VENDOR)/lib64/vendor.huawei.hardware.radio.chr@1.0.so \
     vendor/huawei/hi3660-common/proprietary/vendor/lib64/vendor.huawei.hardware.radio.deprecated@1.0.so:$(TARGET_COPY_OUT_VENDOR)/lib64/vendor.huawei.hardware.radio.deprecated@1.0.so \
     vendor/huawei/hi3660-common/proprietary/vendor/lib64/vendor.huawei.hardware.radio.ims@1.0.so:$(TARGET_COPY_OUT_VENDOR)/lib64/vendor.huawei.hardware.radio.ims@1.0.so \
