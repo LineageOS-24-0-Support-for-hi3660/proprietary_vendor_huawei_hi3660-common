@@ -14,14 +14,10 @@ PRODUCT_COPY_FILES += \
     vendor/huawei/hi3660-common/proprietary/system/lib/libteec_client.so:$(TARGET_COPY_OUT_SYSTEM)/lib/libteec_client.so \
     vendor/huawei/hi3660-common/proprietary/system/lib/libteeclientjni.so:$(TARGET_COPY_OUT_SYSTEM)/lib/libteeclientjni.so \
     vendor/huawei/hi3660-common/proprietary/system/lib/libtuidaemon.so:$(TARGET_COPY_OUT_SYSTEM)/lib/libtuidaemon.so \
-    vendor/huawei/hi3660-common/proprietary/system/lib/vendor.huawei.hardware.libteec@1.0.so:$(TARGET_COPY_OUT_SYSTEM)/lib/vendor.huawei.hardware.libteec@1.0.so \
-    vendor/huawei/hi3660-common/proprietary/system/lib/vendor.huawei.hardware.libteec@2.0.so:$(TARGET_COPY_OUT_SYSTEM)/lib/vendor.huawei.hardware.libteec@2.0.so \
     vendor/huawei/hi3660-common/proprietary/system/lib64/libc_secshared.so:$(TARGET_COPY_OUT_SYSTEM)/lib64/libc_secshared.so \
     vendor/huawei/hi3660-common/proprietary/system/lib64/libteec_client.so:$(TARGET_COPY_OUT_SYSTEM)/lib64/libteec_client.so \
     vendor/huawei/hi3660-common/proprietary/system/lib64/libteeclientjni.so:$(TARGET_COPY_OUT_SYSTEM)/lib64/libteeclientjni.so \
     vendor/huawei/hi3660-common/proprietary/system/lib64/libtuidaemon.so:$(TARGET_COPY_OUT_SYSTEM)/lib64/libtuidaemon.so \
-    vendor/huawei/hi3660-common/proprietary/system/lib64/vendor.huawei.hardware.libteec@1.0.so:$(TARGET_COPY_OUT_SYSTEM)/lib64/vendor.huawei.hardware.libteec@1.0.so \
-    vendor/huawei/hi3660-common/proprietary/system/lib64/vendor.huawei.hardware.libteec@2.0.so:$(TARGET_COPY_OUT_SYSTEM)/lib64/vendor.huawei.hardware.libteec@2.0.so \
     vendor/huawei/hi3660-common/proprietary/vendor/bin/32e6a847-ac89-4f81-8a13-f4ae50451d7f.sec:$(TARGET_COPY_OUT_VENDOR)/bin/32e6a847-ac89-4f81-8a13-f4ae50451d7f.sec \
     vendor/huawei/hi3660-common/proprietary/vendor/bin/335129cd-41fa-4b53-9797-5ccb202a52d4.sec:$(TARGET_COPY_OUT_VENDOR)/bin/335129cd-41fa-4b53-9797-5ccb202a52d4.sec \
     vendor/huawei/hi3660-common/proprietary/vendor/bin/4382f063-a6c3-485f-8786-e275512bd2ad.sec:$(TARGET_COPY_OUT_VENDOR)/bin/4382f063-a6c3-485f-8786-e275512bd2ad.sec \
@@ -248,7 +244,6 @@ PRODUCT_COPY_FILES += \
     vendor/huawei/hi3660-common/proprietary/vendor/lib/libhuaweicust.so:$(TARGET_COPY_OUT_VENDOR)/lib/libhuaweicust.so \
     vendor/huawei/hi3660-common/proprietary/vendor/lib/libhw_display_effect.so:$(TARGET_COPY_OUT_VENDOR)/lib/libhw_display_effect.so \
     vendor/huawei/hi3660-common/proprietary/vendor/lib/libhw_display_test.so:$(TARGET_COPY_OUT_VENDOR)/lib/libhw_display_test.so \
-    vendor/huawei/hi3660-common/proprietary/vendor/lib/libimonitor.so:$(TARGET_COPY_OUT_VENDOR)/lib/libimonitor.so \
     vendor/huawei/hi3660-common/proprietary/vendor/lib/libmediacomm@2.0-client.so:$(TARGET_COPY_OUT_VENDOR)/lib/libmediacomm@2.0-client.so \
     vendor/huawei/hi3660-common/proprietary/vendor/lib/libnvme.so:$(TARGET_COPY_OUT_VENDOR)/lib/libnvme.so \
     vendor/huawei/hi3660-common/proprietary/vendor/lib/liboeminfo.so:$(TARGET_COPY_OUT_VENDOR)/lib/liboeminfo.so \
@@ -274,7 +269,6 @@ PRODUCT_COPY_FILES += \
     vendor/huawei/hi3660-common/proprietary/vendor/lib/vendor.huawei.hardware.hwdisplay.displayengine@1.2.so:$(TARGET_COPY_OUT_VENDOR)/lib/vendor.huawei.hardware.hwdisplay.displayengine@1.2.so \
     vendor/huawei/hi3660-common/proprietary/vendor/lib/vendor.huawei.hardware.hwdisplay.displayfactory@1.0.so:$(TARGET_COPY_OUT_VENDOR)/lib/vendor.huawei.hardware.hwdisplay.displayfactory@1.0.so \
     vendor/huawei/hi3660-common/proprietary/vendor/lib/vendor.huawei.hardware.hwdisplay@1.0.so:$(TARGET_COPY_OUT_VENDOR)/lib/vendor.huawei.hardware.hwdisplay@1.0.so \
-    vendor/huawei/hi3660-common/proprietary/vendor/lib/vendor.huawei.hardware.libteec@2.0.so:$(TARGET_COPY_OUT_VENDOR)/lib/vendor.huawei.hardware.libteec@2.0.so \
     vendor/huawei/hi3660-common/proprietary/vendor/lib/vendor.huawei.hardware.radio.chr@1.0.so:$(TARGET_COPY_OUT_VENDOR)/lib/vendor.huawei.hardware.radio.chr@1.0.so \
     vendor/huawei/hi3660-common/proprietary/vendor/lib/vendor.huawei.hardware.radio.deprecated@1.0.so:$(TARGET_COPY_OUT_VENDOR)/lib/vendor.huawei.hardware.radio.deprecated@1.0.so \
     vendor/huawei/hi3660-common/proprietary/vendor/lib/vendor.huawei.hardware.radio.ims@1.0.so:$(TARGET_COPY_OUT_VENDOR)/lib/vendor.huawei.hardware.radio.ims@1.0.so \
@@ -389,7 +383,6 @@ PRODUCT_COPY_FILES += \
     vendor/huawei/hi3660-common/proprietary/vendor/lib64/libhw_display_effect.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libhw_display_effect.so \
     vendor/huawei/hi3660-common/proprietary/vendor/lib64/libhw_display_test.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libhw_display_test.so \
     vendor/huawei/hi3660-common/proprietary/vendor/lib64/libhwgpschannelclient.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libhwgpschannelclient.so \
-    vendor/huawei/hi3660-common/proprietary/vendor/lib64/libimonitor.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libimonitor.so \
     vendor/huawei/hi3660-common/proprietary/vendor/lib64/libispenhnc.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libispenhnc.so \
     vendor/huawei/hi3660-common/proprietary/vendor/lib64/libjpeghdr.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libjpeghdr.so \
     vendor/huawei/hi3660-common/proprietary/vendor/lib64/libjpeghdr_acore.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libjpeghdr_acore.so \
@@ -460,7 +453,6 @@ PRODUCT_COPY_FILES += \
     vendor/huawei/hi3660-common/proprietary/vendor/lib64/vendor.huawei.hardware.hwdisplay.displayengine@1.2.so:$(TARGET_COPY_OUT_VENDOR)/lib64/vendor.huawei.hardware.hwdisplay.displayengine@1.2.so \
     vendor/huawei/hi3660-common/proprietary/vendor/lib64/vendor.huawei.hardware.hwdisplay.displayfactory@1.0.so:$(TARGET_COPY_OUT_VENDOR)/lib64/vendor.huawei.hardware.hwdisplay.displayfactory@1.0.so \
     vendor/huawei/hi3660-common/proprietary/vendor/lib64/vendor.huawei.hardware.hwdisplay@1.0.so:$(TARGET_COPY_OUT_VENDOR)/lib64/vendor.huawei.hardware.hwdisplay@1.0.so \
-    vendor/huawei/hi3660-common/proprietary/vendor/lib64/vendor.huawei.hardware.libteec@2.0.so:$(TARGET_COPY_OUT_VENDOR)/lib64/vendor.huawei.hardware.libteec@2.0.so \
     vendor/huawei/hi3660-common/proprietary/vendor/lib64/vendor.huawei.hardware.radio.chr@1.0.so:$(TARGET_COPY_OUT_VENDOR)/lib64/vendor.huawei.hardware.radio.chr@1.0.so \
     vendor/huawei/hi3660-common/proprietary/vendor/lib64/vendor.huawei.hardware.radio.deprecated@1.0.so:$(TARGET_COPY_OUT_VENDOR)/lib64/vendor.huawei.hardware.radio.deprecated@1.0.so \
     vendor/huawei/hi3660-common/proprietary/vendor/lib64/vendor.huawei.hardware.radio.ims@1.0.so:$(TARGET_COPY_OUT_VENDOR)/lib64/vendor.huawei.hardware.radio.ims@1.0.so \
