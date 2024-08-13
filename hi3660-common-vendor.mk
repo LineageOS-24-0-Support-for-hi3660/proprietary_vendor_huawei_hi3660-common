@@ -450,3 +450,14 @@ PRODUCT_COPY_FILES += \
 
 PRODUCT_PACKAGES += \
     libril-hisi
+
+ifeq ($(BOARD_HAVE_IR),true)
+PRODUCT_COPY_FILES += \
+    vendor/huawei/hi3660-common/proprietary/vendor/etc/ir_config:$(TARGET_COPY_OUT_VENDOR)/etc/ir_config \
+    vendor/huawei/hi3660-common/proprietary/vendor/lib64/hw/consumerir.hi3660.so:$(TARGET_COPY_OUT_VENDOR)/lib64/hw/consumerir.hi3660.so \
+    vendor/huawei/hi3660-common/proprietary/vendor/lib64/libhi64xxIrAccess.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libhi64xxIrAccess.so \
+    vendor/huawei/hi3660-common/proprietary/vendor/lib64/libhisi-set_regs.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libhisi-set_regs.so \
+    vendor/huawei/hi3660-common/proprietary/vendor/lib64/libhisiIrAccess.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libhisiIrAccess.so \
+    vendor/huawei/hi3660-common/proprietary/vendor/lib64/libir_driver_init.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libir_driver_init.so \
+    vendor/huawei/hi3660-common/proprietary/vendor/lib64/libmaximIrAccess.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libmaximIrAccess.so
+endif
