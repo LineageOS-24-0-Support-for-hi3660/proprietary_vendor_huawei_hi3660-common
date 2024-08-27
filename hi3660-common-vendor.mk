@@ -32,6 +32,7 @@ PRODUCT_COPY_FILES += \
     vendor/huawei/hi3660-common/proprietary/vendor/bin/9b17660b-8968-4eed-917e-dd32379bd548.sec:$(TARGET_COPY_OUT_VENDOR)/bin/9b17660b-8968-4eed-917e-dd32379bd548.sec \
     vendor/huawei/hi3660-common/proprietary/vendor/bin/CameraDaemon:$(TARGET_COPY_OUT_VENDOR)/bin/CameraDaemon \
     vendor/huawei/hi3660-common/proprietary/vendor/bin/a3d05777-b0ec-43b0-8887-a7f93697830a.sec:$(TARGET_COPY_OUT_VENDOR)/bin/a3d05777-b0ec-43b0-8887-a7f93697830a.sec \
+    vendor/huawei/hi3660-common/proprietary/vendor/bin/aptouch_daemon:$(TARGET_COPY_OUT_VENDOR)/bin/aptouch_daemon \
     vendor/huawei/hi3660-common/proprietary/vendor/bin/b4b71581-add2-e89f-d536-f35436dc7973.sec:$(TARGET_COPY_OUT_VENDOR)/bin/b4b71581-add2-e89f-d536-f35436dc7973.sec \
     vendor/huawei/hi3660-common/proprietary/vendor/bin/c30917f8-d869-4379-8f46-4ac62be198dd.sec:$(TARGET_COPY_OUT_VENDOR)/bin/c30917f8-d869-4379-8f46-4ac62be198dd.sec \
     vendor/huawei/hi3660-common/proprietary/vendor/bin/d77c4d60-d279-4425-afa8-7f94559eae16.sec:$(TARGET_COPY_OUT_VENDOR)/bin/d77c4d60-d279-4425-afa8-7f94559eae16.sec \
@@ -114,6 +115,7 @@ PRODUCT_COPY_FILES += \
     vendor/huawei/hi3660-common/proprietary/vendor/etc/higeo_beta.conf:$(TARGET_COPY_OUT_VENDOR)/etc/higeo_beta.conf \
     vendor/huawei/hi3660-common/proprietary/vendor/etc/init/android.hardware.drm@1.1-service.widevine.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.drm@1.1-service.widevine.rc \
     vendor/huawei/hi3660-common/proprietary/vendor/etc/init/android.hardware.secure_element@1.0-service.hisi.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.secure_element@1.0-service.hisi.rc \
+    vendor/huawei/hi3660-common/proprietary/vendor/etc/init/aptouch_daemon.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/aptouch_daemon.rc \
     vendor/huawei/hi3660-common/proprietary/vendor/etc/init/hisecd.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/hisecd.rc \
     vendor/huawei/hi3660-common/proprietary/vendor/etc/init/rild.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/rild.rc \
     vendor/huawei/hi3660-common/proprietary/vendor/etc/init/vendor.huawei.graphics.displayeffect@1.0-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.huawei.graphics.displayeffect@1.0-service.rc \
@@ -415,6 +417,7 @@ PRODUCT_COPY_FILES += \
     vendor/huawei/hi3660-common/proprietary/vendor/lib64/libteec.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libteec.so \
     vendor/huawei/hi3660-common/proprietary/vendor/lib64/libteec_eid.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libteec_eid.so \
     vendor/huawei/hi3660-common/proprietary/vendor/lib64/libteec_vendor.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libteec_vendor.so \
+    vendor/huawei/hi3660-common/proprietary/vendor/lib64/libtpp.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libtpp.so \
     vendor/huawei/hi3660-common/proprietary/vendor/lib64/libtrans_depth_code.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libtrans_depth_code.so \
     vendor/huawei/hi3660-common/proprietary/vendor/lib64/libvio.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libvio.so \
     vendor/huawei/hi3660-common/proprietary/vendor/lib64/soundfx/libhuaweiprocessing.so:$(TARGET_COPY_OUT_VENDOR)/lib64/soundfx/libhuaweiprocessing.so \
