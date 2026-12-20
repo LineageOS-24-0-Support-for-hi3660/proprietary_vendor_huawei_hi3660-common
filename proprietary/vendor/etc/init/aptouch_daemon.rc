@@ -1,7 +1,7 @@
 #tp hostprocessing daemon
 service aptouch /system/vendor/bin/aptouch_daemon
     user root
-    group root system shell dsm wakelock
+    group root system shell wakelock
 
 on boot
     start aptouch
@@ -11,4 +11,3 @@ on property:odm.thp.service_enable=1
 
 on property:odm.thp.service_enable=0
     stop aptouch
-
